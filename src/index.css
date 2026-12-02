@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  --font-serif: "IBM Plex Serif", Georgia, serif;
+  --color-navy-950: #0a1628;
+  --color-navy-900: #0f2140;
+  --color-navy-800: #14305c;
+  --color-brand-600: #0b4f8a;
+  --color-brand-700: #083c69;
+  --color-gold-500: #b8893a;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-100 font-sans text-slate-900 antialiased;
+  }
+  /* hide number spinners for a cleaner, finance-style input */
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"] {
+    -moz-appearance: textfield;
+  }
+}
